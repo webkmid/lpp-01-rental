@@ -1,0 +1,28 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #0b1220;
+  --color-card-dark: #0f1724;
+  --color-muted: #9aa4b2;
+  --color-gold: #d4af37;
+  --color-accent1: #0ea5a4;  /* Dulu disebut 'accent1' */
+  --color-glass: rgba(255, 255, 255, 0.04);
+
+
+  --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  @apply bg-gradient-to-b from-slate-50 to-slate-100;
+}
+@layer base {
+
+  /* Helper untuk scrollbar track, lebih mudah di sini */
+  .horizontal-track::-webkit-scrollbar {
+    height: 10px;
+  }
+  .horizontal-track::-webkit-scrollbar-thumb {
+    @apply bg-slate-900/10 rounded-full;
+  }
+}
